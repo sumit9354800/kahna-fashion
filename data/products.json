@@ -1,0 +1,2081 @@
+[
+  {
+    "id": "KF001",
+    "slug": "royal-maroon-banarasi-silk-saree",
+    "name": "Royal Maroon Banarasi Silk Saree",
+    "category": "saree",
+    "type": "Banarasi Silk Saree",
+    "styles": [
+      "silk",
+      "designer",
+      "bridal"
+    ],
+    "fabric": "Banarasi Silk",
+    "colours": [
+      {
+        "name": "Maroon",
+        "hex": "#6B1D2A"
+      },
+      {
+        "name": "Red",
+        "hex": "#B3172C"
+      }
+    ],
+    "occasion": [
+      "wedding",
+      "festive"
+    ],
+    "workType": "zari",
+    "price": 6499,
+    "mrp": 8999,
+    "discount": 28,
+    "description": "A rich maroon Banarasi silk with real-look gold zari buttis all over and a heavy woven pallu. The kind of saree that gets passed down – perfect for weddings, shagun and Karva Chauth.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Pure Banarasi silk blend"
+      },
+      {
+        "label": "Work",
+        "value": "Woven gold zari buttis and heavy zari pallu"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      },
+      {
+        "label": "Weight",
+        "value": "Approx. 750 g"
+      }
+    ],
+    "care": "Dry clean only. Store wrapped in a soft muslin cloth. Keep zari away from perfume and moisture.",
+    "images": [
+      "bridal2",
+      "bridal3",
+      "saree1"
+    ],
+    "tags": [
+      "banarasi",
+      "silk",
+      "zari",
+      "wedding",
+      "maroon"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 6,
+    "rating": 4.8,
+    "reviews": 64,
+    "popularity": 98,
+    "addedOn": "2026-10-02"
+  },
+  {
+    "id": "KF002",
+    "slug": "red-kanjivaram-style-bridal-silk-saree",
+    "name": "Red Kanjivaram Style Bridal Silk Saree",
+    "category": "saree",
+    "type": "Bridal Silk Saree",
+    "styles": [
+      "silk",
+      "bridal",
+      "designer"
+    ],
+    "fabric": "Art Silk (Kanjivaram style)",
+    "colours": [
+      {
+        "name": "Red",
+        "hex": "#B3172C"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "wedding"
+    ],
+    "workType": "zari",
+    "price": 12999,
+    "mrp": 16999,
+    "discount": 24,
+    "description": "Our showstopper bridal saree – deep red body, broad temple border in antique gold zari and a grand pallu. Made for the pheras and the photos.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Kanjivaram-style art silk"
+      },
+      {
+        "label": "Work",
+        "value": "Broad temple border, antique gold zari"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      },
+      {
+        "label": "Weight",
+        "value": "Approx. 900 g"
+      }
+    ],
+    "care": "Dry clean only. Store wrapped in a soft muslin cloth. Keep zari away from perfume and moisture.",
+    "images": [
+      "bridal4",
+      "bridal5",
+      "saree1"
+    ],
+    "tags": [
+      "bridal",
+      "kanjivaram",
+      "red",
+      "wedding"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 3,
+    "rating": 4.9,
+    "reviews": 31,
+    "popularity": 95,
+    "addedOn": "2026-09-12"
+  },
+  {
+    "id": "KF003",
+    "slug": "peacock-blue-banarasi-georgette-saree",
+    "name": "Peacock Blue Banarasi Georgette Saree",
+    "category": "saree",
+    "type": "Banarasi Georgette Saree",
+    "styles": [
+      "georgette",
+      "designer",
+      "party-wear"
+    ],
+    "fabric": "Banarasi Georgette",
+    "colours": [
+      {
+        "name": "Peacock Blue",
+        "hex": "#0F6E6B"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1C2A4A"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "wedding"
+    ],
+    "workType": "zari",
+    "price": 3799,
+    "mrp": 5499,
+    "discount": 31,
+    "description": "Light, flowy georgette in a deep peacock blue with delicate silver-gold zari jaal. Easy to drape and comfortable for a full day of function.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Banarasi georgette"
+      },
+      {
+        "label": "Work",
+        "value": "Zari jaal weave with woven border"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Dry clean only. Store wrapped in a soft muslin cloth. Keep zari away from perfume and moisture.",
+    "images": [
+      "saree4",
+      "saree7",
+      "saree2"
+    ],
+    "tags": [
+      "georgette",
+      "banarasi",
+      "blue",
+      "festive"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 9,
+    "rating": 4.7,
+    "reviews": 22,
+    "popularity": 88,
+    "addedOn": "2026-11-28"
+  },
+  {
+    "id": "KF004",
+    "slug": "mustard-yellow-haldi-cotton-silk-saree",
+    "name": "Mustard Yellow Haldi Cotton Silk Saree",
+    "category": "saree",
+    "type": "Cotton Silk Saree",
+    "styles": [
+      "cotton",
+      "silk"
+    ],
+    "fabric": "Cotton Silk",
+    "colours": [
+      {
+        "name": "Mustard",
+        "hex": "#D4A017"
+      },
+      {
+        "name": "Yellow",
+        "hex": "#F2C230"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "daily"
+    ],
+    "workType": "zari",
+    "price": 1899,
+    "mrp": 2799,
+    "discount": 32,
+    "description": "Sunny mustard cotton-silk with a contrast pink zari border – made for haldi, pooja and festive mornings. Soft, breathable and easy to manage.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Cotton silk"
+      },
+      {
+        "label": "Work",
+        "value": "Contrast zari border"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Gentle hand wash in cold water separately. Dry in shade. Medium iron.",
+    "images": [
+      "saree5",
+      "saree3",
+      "saree6"
+    ],
+    "tags": [
+      "haldi",
+      "yellow",
+      "cotton silk"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 14,
+    "rating": 4.6,
+    "reviews": 48,
+    "popularity": 90,
+    "addedOn": "2026-08-20"
+  },
+  {
+    "id": "KF005",
+    "slug": "bottle-green-chanderi-silk-saree",
+    "name": "Bottle Green Chanderi Silk Saree",
+    "category": "saree",
+    "type": "Chanderi Silk Saree",
+    "styles": [
+      "silk",
+      "cotton"
+    ],
+    "fabric": "Chanderi Silk",
+    "colours": [
+      {
+        "name": "Bottle Green",
+        "hex": "#0B4D33"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "office",
+      "festive"
+    ],
+    "workType": "zari",
+    "price": 2499,
+    "mrp": 3499,
+    "discount": 29,
+    "description": "Elegant bottle green Chanderi with fine gold buttis. Light enough for office, graceful enough for a family function.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Chanderi silk cotton"
+      },
+      {
+        "label": "Work",
+        "value": "Woven gold buttis and slim border"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Dry clean only. Store wrapped in a soft muslin cloth. Keep zari away from perfume and moisture.",
+    "images": [
+      "saree3",
+      "saree8",
+      "saree2"
+    ],
+    "tags": [
+      "chanderi",
+      "green",
+      "office"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 19,
+    "popularity": 72,
+    "addedOn": "2026-07-15"
+  },
+  {
+    "id": "KF006",
+    "slug": "daily-wear-printed-cotton-saree-indigo-bloom",
+    "name": "Daily Wear Printed Cotton Saree – Indigo Bloom",
+    "category": "saree",
+    "type": "Printed Cotton Saree",
+    "styles": [
+      "cotton"
+    ],
+    "fabric": "Pure Cotton",
+    "colours": [
+      {
+        "name": "Navy",
+        "hex": "#1C2A4A"
+      },
+      {
+        "name": "Off White",
+        "hex": "#F4EEDF"
+      }
+    ],
+    "occasion": [
+      "daily",
+      "office"
+    ],
+    "workType": "print",
+    "price": 799,
+    "mrp": 1199,
+    "discount": 33,
+    "description": "Soft mulmul cotton with an indigo floral block print. Our go-to everyday saree – cool in Delhi summers and gets softer with every wash.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Pure mulmul cotton"
+      },
+      {
+        "label": "Work",
+        "value": "Hand-block style print"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Gentle hand wash in cold water separately. Dry in shade. Medium iron.",
+    "images": [
+      "saree7",
+      "saree4",
+      "saree5"
+    ],
+    "tags": [
+      "daily wear",
+      "cotton",
+      "print",
+      "budget"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 30,
+    "rating": 4.4,
+    "reviews": 112,
+    "popularity": 93,
+    "addedOn": "2026-06-01"
+  },
+  {
+    "id": "KF007",
+    "slug": "pink-floral-georgette-party-wear-saree",
+    "name": "Pink Floral Georgette Party Wear Saree",
+    "category": "saree",
+    "type": "Georgette Party Saree",
+    "styles": [
+      "georgette",
+      "party-wear"
+    ],
+    "fabric": "Georgette",
+    "colours": [
+      {
+        "name": "Pink",
+        "hex": "#E0779B"
+      },
+      {
+        "name": "Peach",
+        "hex": "#F2B49B"
+      }
+    ],
+    "occasion": [
+      "festive"
+    ],
+    "workType": "print",
+    "price": 1499,
+    "mrp": 2299,
+    "discount": 35,
+    "description": "Pretty pink georgette with a soft floral print and sequin lace border. Light, flattering and ready for kitty parties and sangeet nights.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Faux georgette"
+      },
+      {
+        "label": "Work",
+        "value": "Floral print with sequin lace border"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Hand wash or gentle machine wash in cold water. Do not bleach. Low iron.",
+    "images": [
+      "saree2",
+      "saree9",
+      "saree6"
+    ],
+    "tags": [
+      "party wear",
+      "pink",
+      "georgette",
+      "sequin"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 18,
+    "rating": 4.5,
+    "reviews": 27,
+    "popularity": 84,
+    "addedOn": "2026-12-01"
+  },
+  {
+    "id": "KF008",
+    "slug": "black-sequin-designer-party-saree",
+    "name": "Black Sequin Designer Party Saree",
+    "category": "saree",
+    "type": "Designer Party Saree",
+    "styles": [
+      "designer",
+      "party-wear",
+      "georgette"
+    ],
+    "fabric": "Georgette",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1B1B1B"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "wedding"
+    ],
+    "workType": "embroidery",
+    "price": 3499,
+    "mrp": 4999,
+    "discount": 30,
+    "description": "All-over sequin work on soft black georgette – catches the light beautifully at evening receptions and cocktail functions.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Georgette"
+      },
+      {
+        "label": "Work",
+        "value": "All-over sequin & thread embroidery"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      },
+      {
+        "label": "Blouse",
+        "value": "Matching sequin blouse piece"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "saree6",
+      "saree1",
+      "saree3"
+    ],
+    "tags": [
+      "sequin",
+      "black",
+      "party wear",
+      "reception"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 7,
+    "rating": 4.7,
+    "reviews": 15,
+    "popularity": 86,
+    "addedOn": "2026-11-20"
+  },
+  {
+    "id": "KF009",
+    "slug": "purple-organza-saree-with-embroidered-border",
+    "name": "Purple Organza Saree with Embroidered Border",
+    "category": "saree",
+    "type": "Organza Saree",
+    "styles": [
+      "designer",
+      "party-wear"
+    ],
+    "fabric": "Organza",
+    "colours": [
+      {
+        "name": "Purple",
+        "hex": "#5E2B7E"
+      },
+      {
+        "name": "Lavender",
+        "hex": "#B7A2D6"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "wedding"
+    ],
+    "workType": "embroidery",
+    "price": 2799,
+    "mrp": 3999,
+    "discount": 30,
+    "description": "Sheer, glossy organza in royal purple with a hand-finished embroidered border. A modern favourite for engagements and roka.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Organza"
+      },
+      {
+        "label": "Work",
+        "value": "Thread & cut-dana embroidered border"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "saree6",
+      "saree4",
+      "saree5"
+    ],
+    "tags": [
+      "organza",
+      "purple",
+      "designer"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 8,
+    "rating": 4.6,
+    "reviews": 13,
+    "popularity": 70,
+    "addedOn": "2026-09-30"
+  },
+  {
+    "id": "KF010",
+    "slug": "orange-bandhani-gajji-silk-saree",
+    "name": "Orange Bandhani Gajji Silk Saree",
+    "category": "saree",
+    "type": "Bandhani Silk Saree",
+    "styles": [
+      "silk",
+      "designer"
+    ],
+    "fabric": "Gajji Silk",
+    "colours": [
+      {
+        "name": "Orange",
+        "hex": "#E26A2C"
+      },
+      {
+        "name": "Red",
+        "hex": "#B3172C"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "wedding"
+    ],
+    "workType": "print",
+    "price": 4299,
+    "mrp": 5999,
+    "discount": 28,
+    "description": "Traditional Rajasthani bandhani dots on glossy gajji silk with a zari pallu. A bright, auspicious pick for Teej, Karva Chauth and family weddings.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Gajji silk"
+      },
+      {
+        "label": "Work",
+        "value": "Bandhani tie-dye with zari pallu"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Dry clean only. Store wrapped in a soft muslin cloth. Keep zari away from perfume and moisture.",
+    "images": [
+      "saree1",
+      "saree2",
+      "saree8"
+    ],
+    "tags": [
+      "bandhani",
+      "orange",
+      "teej",
+      "silk"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 5,
+    "rating": 4.7,
+    "reviews": 21,
+    "popularity": 76,
+    "addedOn": "2026-08-05"
+  },
+  {
+    "id": "KF011",
+    "slug": "off-white-kerala-kasavu-cotton-saree",
+    "name": "Off White Kerala Kasavu Cotton Saree",
+    "category": "saree",
+    "type": "Kasavu Cotton Saree",
+    "styles": [
+      "cotton"
+    ],
+    "fabric": "Cotton",
+    "colours": [
+      {
+        "name": "Off White",
+        "hex": "#F4EEDF"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "office"
+    ],
+    "workType": "zari",
+    "price": 1299,
+    "mrp": 1799,
+    "discount": 28,
+    "description": "Classic off-white cotton with a golden kasavu border – minimal, graceful and perfect for pooja, Onam or a smart office day.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Pure cotton"
+      },
+      {
+        "label": "Work",
+        "value": "Golden kasavu zari border"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Gentle hand wash in cold water separately. Dry in shade. Medium iron.",
+    "images": [
+      "saree7",
+      "saree3",
+      "saree4"
+    ],
+    "tags": [
+      "kasavu",
+      "white",
+      "cotton",
+      "pooja"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 16,
+    "rating": 4.5,
+    "reviews": 34,
+    "popularity": 74,
+    "addedOn": "2026-07-01"
+  },
+  {
+    "id": "KF012",
+    "slug": "rani-pink-paithani-style-silk-saree",
+    "name": "Rani Pink Paithani Style Silk Saree",
+    "category": "saree",
+    "type": "Paithani Silk Saree",
+    "styles": [
+      "silk",
+      "bridal",
+      "designer"
+    ],
+    "fabric": "Art Silk (Paithani style)",
+    "colours": [
+      {
+        "name": "Rani Pink",
+        "hex": "#C2185B"
+      },
+      {
+        "name": "Peacock Blue",
+        "hex": "#0F6E6B"
+      }
+    ],
+    "occasion": [
+      "wedding",
+      "festive"
+    ],
+    "workType": "zari",
+    "price": 5999,
+    "mrp": 7999,
+    "discount": 25,
+    "description": "Rani pink with a peacock-motif zari pallu and contrast teal border – a Kanha Fashion favourite for brides' mothers and sisters.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Paithani-style art silk"
+      },
+      {
+        "label": "Work",
+        "value": "Peacock motif zari pallu"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Dry clean only. Store wrapped in a soft muslin cloth. Keep zari away from perfume and moisture.",
+    "images": [
+      "bridal5",
+      "bridal1",
+      "saree9"
+    ],
+    "tags": [
+      "paithani",
+      "pink",
+      "peacock",
+      "silk"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 4,
+    "rating": 4.8,
+    "reviews": 29,
+    "popularity": 91,
+    "addedOn": "2026-10-18"
+  },
+  {
+    "id": "KF013",
+    "slug": "lavender-chiffon-office-wear-saree",
+    "name": "Lavender Chiffon Office Wear Saree",
+    "category": "saree",
+    "type": "Chiffon Saree",
+    "styles": [
+      "georgette"
+    ],
+    "fabric": "Chiffon",
+    "colours": [
+      {
+        "name": "Lavender",
+        "hex": "#B7A2D6"
+      },
+      {
+        "name": "Grey",
+        "hex": "#8C8C8C"
+      }
+    ],
+    "occasion": [
+      "office",
+      "daily"
+    ],
+    "workType": "print",
+    "price": 999,
+    "mrp": 1499,
+    "discount": 33,
+    "description": "Feather-light chiffon in soft lavender with a subtle leaf print. Drapes neatly, doesn't wrinkle – made for long workdays.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Chiffon"
+      },
+      {
+        "label": "Work",
+        "value": "Subtle digital print"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Hand wash or gentle machine wash in cold water. Do not bleach. Low iron.",
+    "images": [
+      "saree4",
+      "saree6",
+      "saree5"
+    ],
+    "tags": [
+      "office",
+      "chiffon",
+      "lavender"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 22,
+    "rating": 4.3,
+    "reviews": 18,
+    "popularity": 68,
+    "addedOn": "2026-11-25"
+  },
+  {
+    "id": "KF014",
+    "slug": "wine-velvet-border-tissue-saree",
+    "name": "Wine Velvet Border Tissue Saree",
+    "category": "saree",
+    "type": "Tissue Saree",
+    "styles": [
+      "designer",
+      "party-wear"
+    ],
+    "fabric": "Tissue",
+    "colours": [
+      {
+        "name": "Wine",
+        "hex": "#5A1A2E"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "wedding",
+      "festive"
+    ],
+    "workType": "embroidery",
+    "price": 3999,
+    "mrp": 5499,
+    "discount": 27,
+    "description": "Shimmering tissue with a rich wine velvet border and zardozi detailing – winter wedding glamour without the weight.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Tissue"
+      },
+      {
+        "label": "Work",
+        "value": "Velvet border with zardozi embroidery"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "saree1",
+      "saree6",
+      "saree7"
+    ],
+    "tags": [
+      "tissue",
+      "velvet",
+      "wine",
+      "winter wedding"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": false,
+    "stock": 0,
+    "rating": 4.6,
+    "reviews": 9,
+    "popularity": 66,
+    "addedOn": "2026-12-04"
+  },
+  {
+    "id": "KF015",
+    "slug": "green-leheriya-cotton-saree",
+    "name": "Green Leheriya Cotton Saree",
+    "category": "saree",
+    "type": "Leheriya Cotton Saree",
+    "styles": [
+      "cotton"
+    ],
+    "fabric": "Cotton",
+    "colours": [
+      {
+        "name": "Green",
+        "hex": "#2E7D4F"
+      },
+      {
+        "name": "Yellow",
+        "hex": "#F2C230"
+      }
+    ],
+    "occasion": [
+      "daily",
+      "festive"
+    ],
+    "workType": "print",
+    "price": 899,
+    "mrp": 1299,
+    "discount": 31,
+    "description": "Breezy green and yellow leheriya waves on soft cotton – cheerful, budget-friendly and perfect for Sawan and Teej.",
+    "details": [
+      {
+        "label": "Saree length",
+        "value": "5.5 m saree + 0.8 m unstitched blouse piece (6.3 m total)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Pure cotton"
+      },
+      {
+        "label": "Work",
+        "value": "Leheriya tie-dye print"
+      },
+      {
+        "label": "Blouse",
+        "value": "Unstitched blouse piece included"
+      }
+    ],
+    "care": "Gentle hand wash in cold water separately. Dry in shade. Medium iron.",
+    "images": [
+      "saree3",
+      "saree5",
+      "saree8"
+    ],
+    "tags": [
+      "leheriya",
+      "green",
+      "cotton",
+      "teej",
+      "budget"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 20,
+    "rating": 4.4,
+    "reviews": 40,
+    "popularity": 79,
+    "addedOn": "2026-07-22"
+  },
+  {
+    "id": "KF016",
+    "slug": "floral-cotton-anarkali-suit",
+    "name": "Floral Cotton Anarkali Suit",
+    "category": "suit",
+    "type": "Anarkali Suit",
+    "styles": [
+      "designer",
+      "cotton"
+    ],
+    "fabric": "Cotton",
+    "colours": [
+      {
+        "name": "Peach",
+        "hex": "#F2B49B"
+      },
+      {
+        "name": "Pink",
+        "hex": "#E0779B"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "daily"
+    ],
+    "workType": "print",
+    "price": 1799,
+    "mrp": 2599,
+    "discount": 31,
+    "description": "A flared peach Anarkali in soft cotton with a dainty floral print, paired with churidar and a mulmul dupatta. Twirl-ready and comfortable all day.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Pure cotton kurta & churidar, mulmul dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Floral print with gota trim"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      },
+      {
+        "label": "Kurta length",
+        "value": "48 inches"
+      }
+    ],
+    "care": "Gentle hand wash in cold water separately. Dry in shade. Medium iron.",
+    "images": [
+      "suit4",
+      "suit5",
+      "suit6"
+    ],
+    "tags": [
+      "anarkali",
+      "cotton",
+      "floral",
+      "peach"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 12,
+    "rating": 4.7,
+    "reviews": 58,
+    "popularity": 94,
+    "addedOn": "2026-09-05"
+  },
+  {
+    "id": "KF017",
+    "slug": "mustard-phulkari-punjabi-suit",
+    "name": "Mustard Phulkari Punjabi Suit",
+    "category": "suit",
+    "type": "Punjabi Suit",
+    "styles": [
+      "punjabi-suits"
+    ],
+    "fabric": "Cotton",
+    "colours": [
+      {
+        "name": "Mustard",
+        "hex": "#D4A017"
+      },
+      {
+        "name": "Rani Pink",
+        "hex": "#C2185B"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "wedding"
+    ],
+    "workType": "embroidery",
+    "price": 2299,
+    "mrp": 3299,
+    "discount": 30,
+    "description": "Straight-cut mustard kurta with Patiala salwar and a bright hand-look phulkari dupatta. Pure Punjabi charm for Lohri, Baisakhi and mehendi.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Cotton kurta & Patiala salwar, chiffon phulkari dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Phulkari embroidery on dupatta"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "suit5",
+      "suit3",
+      "suit4"
+    ],
+    "tags": [
+      "phulkari",
+      "punjabi",
+      "patiala",
+      "mustard"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 10,
+    "rating": 4.8,
+    "reviews": 73,
+    "popularity": 97,
+    "addedOn": "2026-08-28"
+  },
+  {
+    "id": "KF018",
+    "slug": "bottle-green-velvet-embroidered-punjabi-suit",
+    "name": "Bottle Green Velvet Embroidered Punjabi Suit",
+    "category": "suit",
+    "type": "Punjabi Suit",
+    "styles": [
+      "punjabi-suits",
+      "designer",
+      "party-wear"
+    ],
+    "fabric": "Velvet",
+    "colours": [
+      {
+        "name": "Bottle Green",
+        "hex": "#0B4D33"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "wedding",
+      "festive"
+    ],
+    "workType": "embroidery",
+    "price": 4999,
+    "mrp": 6999,
+    "discount": 29,
+    "description": "Winter-wedding ready: plush bottle green velvet kurta with gold zari and dabka embroidery, silk salwar and net dupatta.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Velvet kurta, silk salwar, net dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Zari & dabka embroidery on neck and daman"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "suit6",
+      "suit1",
+      "suit2"
+    ],
+    "tags": [
+      "velvet",
+      "green",
+      "winter",
+      "punjabi"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 6,
+    "rating": 4.8,
+    "reviews": 12,
+    "popularity": 85,
+    "addedOn": "2026-11-30"
+  },
+  {
+    "id": "KF019",
+    "slug": "pink-chikankari-georgette-salwar-suit",
+    "name": "Pink Chikankari Georgette Salwar Suit",
+    "category": "suit",
+    "type": "Chikankari Salwar Suit",
+    "styles": [
+      "salwar-suits",
+      "georgette",
+      "designer"
+    ],
+    "fabric": "Georgette",
+    "colours": [
+      {
+        "name": "Pink",
+        "hex": "#E0779B"
+      },
+      {
+        "name": "Off White",
+        "hex": "#F4EEDF"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "office"
+    ],
+    "workType": "embroidery",
+    "price": 2999,
+    "mrp": 3999,
+    "discount": 25,
+    "description": "Lucknowi-style chikankari on soft pink georgette with a cotton lining, straight pants and a chiffon dupatta. Elegant for Eid, Diwali visits and office parties.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Georgette kurta with cotton lining, cotton pants, chiffon dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Chikankari thread embroidery"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "suit3",
+      "suit4",
+      "suit5"
+    ],
+    "tags": [
+      "chikankari",
+      "pink",
+      "lucknowi",
+      "georgette"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 9,
+    "rating": 4.7,
+    "reviews": 24,
+    "popularity": 89,
+    "addedOn": "2026-11-18"
+  },
+  {
+    "id": "KF020",
+    "slug": "navy-blue-daily-wear-cotton-salwar-suit",
+    "name": "Navy Blue Daily Wear Cotton Salwar Suit",
+    "category": "suit",
+    "type": "Cotton Salwar Suit",
+    "styles": [
+      "salwar-suits",
+      "cotton"
+    ],
+    "fabric": "Cotton",
+    "colours": [
+      {
+        "name": "Navy",
+        "hex": "#1C2A4A"
+      },
+      {
+        "name": "Off White",
+        "hex": "#F4EEDF"
+      }
+    ],
+    "occasion": [
+      "daily",
+      "office"
+    ],
+    "workType": "print",
+    "price": 899,
+    "mrp": 1299,
+    "discount": 31,
+    "description": "Simple, smart and value-for-money: navy cotton kurta with white motif print, matching salwar and dupatta. Ideal for daily wear and college.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Pure cotton"
+      },
+      {
+        "label": "Work",
+        "value": "Screen print"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      }
+    ],
+    "care": "Gentle hand wash in cold water separately. Dry in shade. Medium iron.",
+    "images": [
+      "suit3",
+      "suit1",
+      "suit2"
+    ],
+    "tags": [
+      "daily wear",
+      "cotton",
+      "navy",
+      "budget"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 25,
+    "rating": 4.4,
+    "reviews": 96,
+    "popularity": 92,
+    "addedOn": "2026-06-15"
+  },
+  {
+    "id": "KF021",
+    "slug": "unstitched-cambric-cotton-dress-material-lemon-print",
+    "name": "Unstitched Cambric Cotton Dress Material – Lemon Print",
+    "category": "suit",
+    "type": "Unstitched Dress Material",
+    "styles": [
+      "salwar-suits",
+      "cotton",
+      "dress-material"
+    ],
+    "fabric": "Cambric Cotton",
+    "colours": [
+      {
+        "name": "Yellow",
+        "hex": "#F2C230"
+      },
+      {
+        "name": "Green",
+        "hex": "#2E7D4F"
+      }
+    ],
+    "occasion": [
+      "daily"
+    ],
+    "workType": "print",
+    "price": 799,
+    "mrp": 1099,
+    "discount": 27,
+    "description": "Fresh lemon-yellow cambric cotton dress material with a green botanical print. Get it stitched your way – kurta, salwar or palazzo.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Unstitched top 2.5 m, bottom 2.5 m, dupatta 2.25 m"
+      },
+      {
+        "label": "Fabric",
+        "value": "Cambric cotton top & bottom, cotton dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Digital print"
+      },
+      {
+        "label": "Stitching",
+        "value": "Unstitched dress material – stitch to your fit"
+      }
+    ],
+    "care": "Gentle hand wash in cold water separately. Dry in shade. Medium iron.",
+    "images": [
+      "suit6",
+      "suit3",
+      "suit1"
+    ],
+    "tags": [
+      "unstitched",
+      "dress material",
+      "cotton",
+      "budget"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 28,
+    "rating": 4.3,
+    "reviews": 37,
+    "popularity": 75,
+    "addedOn": "2026-07-10"
+  },
+  {
+    "id": "KF022",
+    "slug": "maroon-silk-embroidered-unstitched-suit",
+    "name": "Maroon Silk Embroidered Unstitched Suit",
+    "category": "suit",
+    "type": "Unstitched Dress Material",
+    "styles": [
+      "salwar-suits",
+      "silk",
+      "dress-material",
+      "designer"
+    ],
+    "fabric": "Chanderi Silk",
+    "colours": [
+      {
+        "name": "Maroon",
+        "hex": "#6B1D2A"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "wedding"
+    ],
+    "workType": "embroidery",
+    "price": 2599,
+    "mrp": 3599,
+    "discount": 28,
+    "description": "Rich maroon Chanderi silk top with zari embroidered yoke, santoon bottom and a banarasi dupatta. Stitch it as a straight suit or an Anarkali.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Unstitched top 2.5 m, bottom 2.5 m, dupatta 2.25 m"
+      },
+      {
+        "label": "Fabric",
+        "value": "Chanderi silk top, santoon bottom, banarasi silk dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Zari embroidered yoke"
+      },
+      {
+        "label": "Stitching",
+        "value": "Unstitched dress material – stitch to your fit"
+      }
+    ],
+    "care": "Dry clean only. Store wrapped in a soft muslin cloth. Keep zari away from perfume and moisture.",
+    "images": [
+      "suit2",
+      "suit1",
+      "suit4"
+    ],
+    "tags": [
+      "unstitched",
+      "silk",
+      "maroon",
+      "festive"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 8,
+    "rating": 4.6,
+    "reviews": 20,
+    "popularity": 77,
+    "addedOn": "2026-10-10"
+  },
+  {
+    "id": "KF023",
+    "slug": "teal-sharara-suit-with-gota-work",
+    "name": "Teal Sharara Suit with Gota Work",
+    "category": "suit",
+    "type": "Sharara Suit",
+    "styles": [
+      "designer",
+      "party-wear"
+    ],
+    "fabric": "Georgette",
+    "colours": [
+      {
+        "name": "Peacock Blue",
+        "hex": "#0F6E6B"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "wedding",
+      "festive"
+    ],
+    "workType": "embroidery",
+    "price": 3899,
+    "mrp": 5499,
+    "discount": 29,
+    "description": "Short kurti with gota-patti lace, flared sharara and a matching net dupatta – a mehendi and sangeet favourite in our signature peacock teal.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Georgette kurti & sharara, net dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Gota patti work"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "suit2",
+      "suit5",
+      "suit6"
+    ],
+    "tags": [
+      "sharara",
+      "teal",
+      "gota",
+      "mehendi"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 5,
+    "rating": 4.7,
+    "reviews": 11,
+    "popularity": 83,
+    "addedOn": "2026-12-03"
+  },
+  {
+    "id": "KF024",
+    "slug": "red-bridal-embroidered-anarkali-suit",
+    "name": "Red Bridal Embroidered Anarkali Suit",
+    "category": "suit",
+    "type": "Bridal Anarkali Suit",
+    "styles": [
+      "designer",
+      "bridal",
+      "party-wear"
+    ],
+    "fabric": "Net & Silk",
+    "colours": [
+      {
+        "name": "Red",
+        "hex": "#B3172C"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "wedding"
+    ],
+    "workType": "embroidery",
+    "price": 8999,
+    "mrp": 11999,
+    "discount": 25,
+    "description": "Floor-length red Anarkali with heavy zardozi and stone work, silk churidar and a double dupatta. For brides who prefer a suit over a lehenga.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Net kurta with silk lining, silk churidar, net & velvet dupattas"
+      },
+      {
+        "label": "Work",
+        "value": "Zardozi, stone and sequin embroidery"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      },
+      {
+        "label": "Customisation",
+        "value": "Free basic fitting alterations at the store"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "bridal4",
+      "bridal3",
+      "suit1"
+    ],
+    "tags": [
+      "bridal",
+      "anarkali",
+      "red",
+      "zardozi"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 2,
+    "rating": 4.9,
+    "reviews": 8,
+    "popularity": 82,
+    "addedOn": "2026-10-25"
+  },
+  {
+    "id": "KF025",
+    "slug": "lavender-rayon-kurta-palazzo-set",
+    "name": "Lavender Rayon Kurta Palazzo Set",
+    "category": "suit",
+    "type": "Kurta Palazzo Set",
+    "styles": [
+      "salwar-suits"
+    ],
+    "fabric": "Rayon",
+    "colours": [
+      {
+        "name": "Lavender",
+        "hex": "#B7A2D6"
+      },
+      {
+        "name": "Off White",
+        "hex": "#F4EEDF"
+      }
+    ],
+    "occasion": [
+      "office",
+      "daily"
+    ],
+    "workType": "print",
+    "price": 1199,
+    "mrp": 1699,
+    "discount": 29,
+    "description": "Easy-breezy rayon kurta with palazzo and a chiffon dupatta. Doesn't crush, looks neat all day – a working woman's best friend.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Rayon kurta & palazzo, chiffon dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Foil print"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      }
+    ],
+    "care": "Hand wash or gentle machine wash in cold water. Do not bleach. Low iron.",
+    "images": [
+      "suit3",
+      "suit4",
+      "suit5"
+    ],
+    "tags": [
+      "office",
+      "palazzo",
+      "rayon",
+      "lavender"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 17,
+    "rating": 4.4,
+    "reviews": 29,
+    "popularity": 71,
+    "addedOn": "2026-09-15"
+  },
+  {
+    "id": "KF026",
+    "slug": "black-mirror-work-patiala-suit",
+    "name": "Black Mirror Work Patiala Suit",
+    "category": "suit",
+    "type": "Punjabi Suit",
+    "styles": [
+      "punjabi-suits",
+      "party-wear"
+    ],
+    "fabric": "Cotton Silk",
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1B1B1B"
+      },
+      {
+        "name": "Rani Pink",
+        "hex": "#C2185B"
+      }
+    ],
+    "occasion": [
+      "festive"
+    ],
+    "workType": "embroidery",
+    "price": 2199,
+    "mrp": 2999,
+    "discount": 27,
+    "description": "Black cotton-silk kurta with mirror and thread work, Patiala salwar in rani pink and a contrast dupatta. Bold, festive, bhangra-ready.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Cotton silk kurta, cotton Patiala, chiffon dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Mirror & thread embroidery"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "suit5",
+      "suit6",
+      "suit2"
+    ],
+    "tags": [
+      "patiala",
+      "mirror work",
+      "black",
+      "punjabi"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": false,
+    "stock": 0,
+    "rating": 4.6,
+    "reviews": 33,
+    "popularity": 80,
+    "addedOn": "2026-08-12"
+  },
+  {
+    "id": "KF027",
+    "slug": "peach-organza-designer-straight-suit",
+    "name": "Peach Organza Designer Straight Suit",
+    "category": "suit",
+    "type": "Designer Straight Suit",
+    "styles": [
+      "designer",
+      "salwar-suits"
+    ],
+    "fabric": "Organza",
+    "colours": [
+      {
+        "name": "Peach",
+        "hex": "#F2B49B"
+      },
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "wedding"
+    ],
+    "workType": "embroidery",
+    "price": 3299,
+    "mrp": 4499,
+    "discount": 27,
+    "description": "Pastel peach organza kurta with delicate floral embroidery, straight pants and an organza dupatta with scalloped edges. Soft, modern and photo-perfect.",
+    "details": [
+      {
+        "label": "Set includes",
+        "value": "Kurta, bottom and dupatta (3-piece)"
+      },
+      {
+        "label": "Fabric",
+        "value": "Organza kurta with lining, silk pants, organza dupatta"
+      },
+      {
+        "label": "Work",
+        "value": "Floral thread & sequin embroidery"
+      },
+      {
+        "label": "Stitching",
+        "value": "Ready to wear · Sizes M, L, XL, XXL"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "suit4",
+      "suit5",
+      "suit1"
+    ],
+    "tags": [
+      "organza",
+      "peach",
+      "pastel",
+      "designer"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 7,
+    "rating": 4.7,
+    "reviews": 10,
+    "popularity": 78,
+    "addedOn": "2026-11-22"
+  },
+  {
+    "id": "KF028",
+    "slug": "multicolour-phulkari-dupatta",
+    "name": "Multicolour Phulkari Dupatta",
+    "category": "dupatta",
+    "type": "Phulkari Dupatta",
+    "styles": [
+      "dupattas",
+      "punjabi-suits"
+    ],
+    "fabric": "Chiffon",
+    "colours": [
+      {
+        "name": "Rani Pink",
+        "hex": "#C2185B"
+      },
+      {
+        "name": "Orange",
+        "hex": "#E26A2C"
+      },
+      {
+        "name": "Green",
+        "hex": "#2E7D4F"
+      }
+    ],
+    "occasion": [
+      "festive",
+      "wedding"
+    ],
+    "workType": "embroidery",
+    "price": 999,
+    "mrp": 1499,
+    "discount": 33,
+    "description": "Vibrant hand-look phulkari embroidery on chiffon – instantly lifts a plain suit. A must-have in every Punjabi wardrobe.",
+    "details": [
+      {
+        "label": "Size",
+        "value": "2.25 m × 1 m"
+      },
+      {
+        "label": "Fabric",
+        "value": "Chiffon"
+      },
+      {
+        "label": "Work",
+        "value": "Phulkari thread embroidery"
+      }
+    ],
+    "care": "Dry clean recommended. Iron on the reverse side to protect the embroidery.",
+    "images": [
+      "dupatta2",
+      "dupatta3",
+      "dupatta1"
+    ],
+    "tags": [
+      "phulkari",
+      "dupatta",
+      "multicolour"
+    ],
+    "isNew": false,
+    "isBestseller": true,
+    "inStock": true,
+    "stock": 24,
+    "rating": 4.8,
+    "reviews": 85,
+    "popularity": 96,
+    "addedOn": "2026-07-30"
+  },
+  {
+    "id": "KF029",
+    "slug": "gold-banarasi-silk-dupatta",
+    "name": "Gold Banarasi Silk Dupatta",
+    "category": "dupatta",
+    "type": "Banarasi Dupatta",
+    "styles": [
+      "dupattas",
+      "silk"
+    ],
+    "fabric": "Banarasi Silk",
+    "colours": [
+      {
+        "name": "Gold",
+        "hex": "#C9A04A"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#6B1D2A"
+      }
+    ],
+    "occasion": [
+      "wedding",
+      "festive"
+    ],
+    "workType": "zari",
+    "price": 1499,
+    "mrp": 2199,
+    "discount": 32,
+    "description": "Rich banarasi silk dupatta with an all-over zari jaal and tassels – pair it with a plain velvet or silk suit for instant wedding glam.",
+    "details": [
+      {
+        "label": "Size",
+        "value": "2.25 m × 1 m"
+      },
+      {
+        "label": "Fabric",
+        "value": "Banarasi silk"
+      },
+      {
+        "label": "Work",
+        "value": "Zari jaal weave with tassels"
+      }
+    ],
+    "care": "Dry clean only. Store wrapped in a soft muslin cloth. Keep zari away from perfume and moisture.",
+    "images": [
+      "dupatta1",
+      "dupatta2",
+      "dupatta3"
+    ],
+    "tags": [
+      "banarasi",
+      "dupatta",
+      "gold",
+      "wedding"
+    ],
+    "isNew": true,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 26,
+    "popularity": 81,
+    "addedOn": "2026-11-15"
+  },
+  {
+    "id": "KF030",
+    "slug": "bandhani-cotton-dupatta-red-yellow",
+    "name": "Bandhani Cotton Dupatta – Red & Yellow",
+    "category": "dupatta",
+    "type": "Bandhani Dupatta",
+    "styles": [
+      "dupattas",
+      "cotton"
+    ],
+    "fabric": "Cotton",
+    "colours": [
+      {
+        "name": "Red",
+        "hex": "#B3172C"
+      },
+      {
+        "name": "Yellow",
+        "hex": "#F2C230"
+      }
+    ],
+    "occasion": [
+      "daily",
+      "festive"
+    ],
+    "workType": "print",
+    "price": 499,
+    "mrp": 799,
+    "discount": 38,
+    "description": "Classic red and yellow bandhani on soft cotton with a gota border. Light, colourful and under ₹500 – great for gifting too.",
+    "details": [
+      {
+        "label": "Size",
+        "value": "2.25 m × 1 m"
+      },
+      {
+        "label": "Fabric",
+        "value": "Cotton"
+      },
+      {
+        "label": "Work",
+        "value": "Bandhani tie-dye with gota border"
+      }
+    ],
+    "care": "Gentle hand wash in cold water separately. Dry in shade. Medium iron.",
+    "images": [
+      "dupatta2",
+      "dupatta3",
+      "dupatta1"
+    ],
+    "tags": [
+      "bandhani",
+      "dupatta",
+      "budget",
+      "gift"
+    ],
+    "isNew": false,
+    "isBestseller": false,
+    "inStock": true,
+    "stock": 35,
+    "rating": 4.5,
+    "reviews": 52,
+    "popularity": 87,
+    "addedOn": "2026-06-25"
+  }
+]

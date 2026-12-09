@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens (--maroon, --gold, --cream, --peacock, --ink …) are defined in
+   design-tokens.js and emitted onto :root by tailwind.config.ts. */
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; scroll-behavior: smooth; }
+  body {
+    @apply bg-cream font-body text-ink antialiased;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  @media (min-width: 768px) { body { font-size: 16px; } }
+  h1, h2, h3, h4 { @apply font-heading text-maroon; line-height: 1.2; }
+  html[lang="hi"] body { font-family: var(--font-hindi), var(--font-body), sans-serif; }
+  :focus-visible { outline: 3px solid var(--peacock); outline-offset: 2px; border-radius: 4px; }
+  ::selection { background: var(--gold-light); color: var(--ink); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  .container-kf { @apply mx-auto w-full max-w-7xl px-4 md:px-6; }
+  .card { @apply rounded-card border border-gold/40 bg-white shadow-soft; }
+  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-card px-5 py-2.5 text-sm font-semibold transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-maroon text-white hover:bg-maroon-dark; }
+  .btn-gold { @apply btn bg-gold text-ink hover:bg-gold-dark hover:text-white; }
+  .btn-outline { @apply btn border border-maroon text-maroon hover:bg-maroon hover:text-white; }
+  .btn-whatsapp { @apply btn bg-whatsapp text-white hover:brightness-110; }
+  .btn-peacock { @apply btn bg-peacock text-white hover:brightness-110; }
+  .input { @apply min-h-[44px] w-full rounded-card border border-ink/20 bg-white px-3 py-2 text-ink placeholder:text-ink-soft/70 focus:border-peacock focus:outline-none focus:ring-2 focus:ring-peacock/30; }
+  .label { @apply mb-1 block text-sm font-medium text-ink; }
+  .chip { @apply inline-flex min-h-[36px] items-center rounded-full border border-ink/15 bg-white px-3 text-sm transition-colors hover:border-maroon; }
+  .chip-active { @apply border-maroon bg-maroon text-white hover:border-maroon; }
+  .gold-rule { @apply h-px w-full bg-gradient-to-r from-transparent via-gold to-transparent; }
+  .prose-kf p { @apply mb-3 text-ink-soft; }
+  .prose-kf h2 { @apply mb-2 mt-6 text-xl; }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+}
+
+/* Subtle woven-fabric texture used behind sections & image placeholders */
+.fabric-bg {
+  background-color: var(--cream-dark);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(201,160,74,.10) 0 2px, transparent 2px 10px),
+    repeating-linear-gradient(-45deg, rgba(107,29,42,.06) 0 2px, transparent 2px 10px);
+}
