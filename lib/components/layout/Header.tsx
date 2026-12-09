@@ -4,6 +4,7 @@ import { Heart, Menu, Search, ShoppingBag, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "./Logo";
 import { LanguageToggle } from "./LanguageToggle";
@@ -35,7 +36,21 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
 
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   useEffect(() => setMenuOpen(false), [pathname]);
+
+  // Lock page scroll and allow Esc to close while the mobile menu is open.
+  useEffect(() => {
+    if (!menuOpen) return;
+    document.body.style.overflow = "hidden";
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMenuOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [menuOpen]);
 
   const iconBtn = "relative flex h-11 w-11 items-center justify-center rounded-full text-maroon hover:bg-cream-dark";
 
@@ -73,13 +88,16 @@ export function Header() {
         </div>
       </div>
 
-      {/* Mobile slide-in menu */}
+      {/* Mobile slide-in menu.
+          Rendered into <body> via a portal: the header uses backdrop-blur, and
+          backdrop-filter traps position:fixed children inside the 64px header. */}
+      {mounted && createPortal(
       <AnimatePresence>
         {menuOpen && (
-          <motion.div className="fixed inset-0 z-50 bg-ink/50 lg:hidden" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setMenuOpen(false)}>
+          <motion.div className="fixed inset-0 z-[80] bg-ink/50 lg:hidden" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setMenuOpen(false)}>
             <motion.nav
               aria-label="Mobile"
-              className="flex h-full w-[82%] max-w-xs flex-col overflow-y-auto bg-cream shadow-lift"
+              className="flex h-full w-[82%] max-w-xs flex-col overflow-y-auto bg-cream pb-[env(safe-area-inset-bottom)] shadow-lift"
               initial={{ x: "-100%" }}
               animate={{ x: 0 }}
               exit={{ x: "-100%" }}
@@ -108,7 +126,9 @@ export function Header() {
             </motion.nav>
           </motion.div>
         )}
-      </AnimatePresence>
+      </AnimatePresence>,
+      document.body
+      )}
     </header>
   );
 }

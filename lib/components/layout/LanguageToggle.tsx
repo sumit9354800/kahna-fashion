@@ -5,7 +5,7 @@ import { usePrefs } from "@/store/ui";
 export function LanguageToggle() {
   const { lang, setLang } = usePrefs();
   return (
-    <div role="group" aria-label="Language" className="flex overflow-hidden rounded-full border border-gold/60 text-xs font-semibold">
+    <div role="group" aria-label="Language" className="inline-flex overflow-hidden rounded-full border border-gold/60 text-xs font-semibold">
       {(["en", "hi"] as const).map((l) => (
         <button
           key={l}
